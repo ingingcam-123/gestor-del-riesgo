@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  Página de presentación de "¿Quién quiere ser Gestor del Riesgo?"
+  Red de Salud del Centro E.S.E.
+  Función: mostrar el logo y la imagen del juego cuando el enlace se comparte
+  (WhatsApp, Teams, Outlook, Facebook, LinkedIn) y redirigir de inmediato a la
+  aplicación publicada en Google Apps Script.
+-->
+<title>¿Quién quiere ser Gestor del Riesgo? | Red de Salud del Centro E.S.E.</title>
+<meta name="description" content="Reto institucional de Gestión Integral del Riesgo. Demuestra tus conocimientos y conviértete en un experto en gestión de riesgos. 3 preguntas, menos de 3 minutos.">
+
+<!-- Vista previa al compartir (Open Graph / WhatsApp / Facebook / LinkedIn / Teams) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Red de Salud del Centro E.S.E.">
+<meta property="og:title" content="¿Quién quiere ser Gestor del Riesgo? 🎯">
+<meta property="og:description" content="Reto institucional de Gestión Integral del Riesgo · 3 preguntas · menos de 3 minutos · Copa Gestor del Riesgo 2026.">
+<meta property="og:url" content="https://ingingcam-123.github.io/gestor-del-riesgo/">
+<meta property="og:image" content="https://ingingcam-123.github.io/gestor-del-riesgo/vista-previa.png">
+<meta property="og:image:secure_url" content="https://ingingcam-123.github.io/gestor-del-riesgo/vista-previa.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="¿Quién quiere ser Gestor del Riesgo? – Red de Salud del Centro E.S.E.">
+<meta property="og:locale" content="es_CO">
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="¿Quién quiere ser Gestor del Riesgo? 🎯">
+<meta name="twitter:description" content="Reto institucional de Gestión Integral del Riesgo · Red de Salud del Centro E.S.E.">
+<meta name="twitter:image" content="https://ingingcam-123.github.io/gestor-del-riesgo/vista-previa.png">
+
+<!-- Ícono institucional -->
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icono.png">
+<meta name="theme-color" content="#0A1F4D">
+
+<!-- Redirección a la aplicación (los servicios de vista previa no la siguen) -->
+<meta http-equiv="refresh" content="1;url=https://script.google.com/macros/s/AKfycbwBdyj_qMCZE7qcZHch6i-I_RbN72VExCSTH-I-0TOGq724YuLVv1kt21BhMRNl3UR6kw/exec">
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+       background:linear-gradient(160deg,#0A1F4D,#061638);color:#fff;text-align:center}
+  img.emb{width:min(260px,60vw);filter:drop-shadow(0 16px 30px rgba(0,0,0,.5))}
+  h1{font-size:clamp(22px,5vw,34px);margin:18px 12px 6px}
+  p{color:#BFD3FF;margin:0 16px 22px}
+  a.btn{display:inline-block;background:#3AAA35;color:#fff;text-decoration:none;font-weight:800;padding:14px 28px;border-radius:14px}
+  .logo{margin-top:26px;background:#fff;border-radius:12px;padding:6px 10px;display:inline-block}
+  .logo img{height:54px;display:block}
+</style>
+</head>
+<body>
+  <main>
+    <img class="emb" src="emblema.png" alt="¿Quién quiere ser Gestor del Riesgo?">
+    <h1>¿Quién quiere ser Gestor del Riesgo?</h1>
+    <p>Abriendo el reto institucional…</p>
+    <a class="btn" id="ir" href="https://script.google.com/macros/s/AKfycbwBdyj_qMCZE7qcZHch6i-I_RbN72VExCSTH-I-0TOGq724YuLVv1kt21BhMRNl3UR6kw/exec">▶ INGRESAR AL DESAFÍO</a>
+    <div><span class="logo"><img src="icono.png" alt="Red de Salud del Centro E.S.E."></span></div>
+  </main>
+<script>
+  // Conserva parámetros (por ejemplo ?admin=1) y redirige de inmediato.
+  var app = 'https://script.google.com/macros/s/AKfycbwBdyj_qMCZE7qcZHch6i-I_RbN72VExCSTH-I-0TOGq724YuLVv1kt21BhMRNl3UR6kw/exec';
+  var destino = app + (location.search || '');
+  document.getElementById('ir').href = destino;
+  location.replace(destino);
+</script>
+</body>
+</html>
